@@ -1,0 +1,24 @@
+# Titanic, lector_2: lo escrito a mano (work/notas.txt, work/com.txt y work/gen.py)
+L 0xFDE8 carga_los_cuatro_bloques Los tres de datos, el programa y a jugar
+L 0xFE22 lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0xFE38 espera_el_tono Hasta oirlo
+L 0xFE5B busca_el_sincronismo El pulso corto
+L 0xFEA4 dos_flancos Mide un pulso entero
+L 0xFEA8 un_flanco Mide medio pulso y cambia el borde
+L 0xFECB fin_de_lectura Apaga el motor y repone el borde
+= 0xFDE8 la pila, por debajo de los datos|el primer bloque de datos
+C 0xFDF4 con la marca de datos
+C 0xFDF5 leer, no comprobar
+C 0xFDF8 el segundo bloque: las ultimas piezas y el mapa
+C 0xFDFC 3.968 bytes
+C 0xFE01 con la marca de datos
+C 0xFE02 leer, no comprobar
+C 0xFE05 el tercero: el marco, que se pisa luego, y las figuras
+C 0xFE0E con la marca de datos
+C 0xFE0F leer, no comprobar
+C 0xFE12 el programa
+C 0xFE1B con la marca de datos
+C 0xFE1C leer, no comprobar
+C 0xFEA1 con acarreo, la suma cuadra; quien llama no lo mira, y el juego arranca igual
+C 0xFEBF un numero cualquiera
+C 0xFEC3 al color del borde: las rayas de la carga

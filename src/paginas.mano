@@ -1,0 +1,12 @@
+# Titanic, paginas: lo escrito a mano (work/notas.txt, work/com.txt y work/gen.py)
+L 0xDEBB ranura_de_la_pagina_0 La que encontro ranuras.asm
+L 0xDEC0 ranura_de_la_pagina_1 La que encontro ranuras.asm
+L 0xDEC5 ranura_de_la_pagina_2 La que encontro ranuras.asm
+L 0xDEDA cambia_esa_ranura Con su subranura
+= 0xDEBB la tabla que dejo ranuras.asm|los bits de la pagina 0
+= 0xDEC0 la tabla que dejo ranuras.asm|los bits de la pagina 1
+= 0xDEC5 la tabla que dejo ranuras.asm|los bits de la pagina 2
+C 0xDECA los dos bits de esa pagina
+C 0xDED0 los dos bits de esa pagina
+C 0xDED6 los dos bits de esa pagina
+D 0xDEAC 0xDEBB suelto_DEAC Las otras tres entradas de lo que sigue, para las ranuras de antes

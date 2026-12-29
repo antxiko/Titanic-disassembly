@@ -1,0 +1,2 @@
+0xFA00  # jp del cargador
+0xFAE3  # la rutina de leer la mete en la pila

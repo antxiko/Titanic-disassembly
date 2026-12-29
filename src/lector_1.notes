@@ -1,0 +1,87 @@
+# Generado por tools/anota.py a partir de src/lector_1.mano. No se edita.
+L 0xFA00 carga_los_cuatro_bloques Los tres de datos, el programa y a jugar
+L 0xFA3A lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0xFA50 espera_el_tono Hasta oirlo
+L 0xFA73 busca_el_sincronismo El pulso corto
+L 0xFABC dos_flancos Mide un pulso entero
+L 0xFAC0 un_flanco Mide medio pulso y cambia el borde
+L 0xFAE3 fin_de_lectura Apaga el motor y repone el borde
+C 0xfa00 la pila, por debajo de los datos
+C 0xfa03 el primer bloque de datos
+C 0xfa0c con la marca de datos
+C 0xfa0d leer, no comprobar
+C 0xfa10 el segundo bloque: las ultimas piezas y el mapa
+C 0xfa14 3.968 bytes
+C 0xfa19 con la marca de datos
+C 0xfa1a leer, no comprobar
+C 0xfa1d el tercero: el marco, que se pisa luego, y las figuras
+C 0xfa26 con la marca de datos
+C 0xfa27 leer, no comprobar
+C 0xfa2a el programa
+C 0xfa33 con la marca de datos
+C 0xfa34 leer, no comprobar
+C 0xfa3a la rutina: apaga el motor y repone el borde
+C 0xfa3d guarda HL: se saca mas adelante, en otra parte
+C 0xfa3e guarda A y banderas: hace falta para otra cosa (elige el registro del PSG)
+C 0xfa45 elige el registro del PSG
+C 0xfa47 A y banderas otra vez, como en 0xFA3E
+C 0xfa49 guarda A en el otro juego
+C 0xfa4b sin interrupciones mientras: mide medio pulso y cambia el borde
+C 0xfa50 mide medio pulso y cambia el borde
+C 0xfa53 no: hasta oirlo
+C 0xfa58 repite desde 0xFA58, B vueltas
+C 0xfa5b queda algo en HL?
+C 0xfa5c cero si los dos bytes de HL lo son
+C 0xfa5d no: atras, a 0xFA58
+C 0xfa5f mide un pulso entero
+C 0xfa62 no: hasta oirlo
+C 0xfa66 mide un pulso entero
+C 0xfa69 no: hasta oirlo
+C 0xfa6e no: hasta oirlo
+C 0xfa71 no: atras, a 0xFA64: mide un pulso entero
+C 0xfa75 mide medio pulso y cambia el borde
+C 0xfa78 no: hasta oirlo
+C 0xfa7d no: el pulso corto
+C 0xfa7f mide medio pulso y cambia el borde
+C 0xfa82 sale de busca_el_sincronismo si un_flanco vuelve con NC
+C 0xfa87 adelante, a 0xFAA1: mide un pulso entero
+C 0xfa89 guarda A en el otro juego
+C 0xfa8a no: adelante, a 0xFA91
+C 0xfa8f adelante, a 0xFA9B
+C 0xfa94 sale de busca_el_sincronismo si no es cero
+C 0xfa98 DE al byte siguiente, para la proxima
+C 0xfa99 adelante, a 0xFA9D: mide un pulso entero
+C 0xfa9b IX al byte siguiente
+C 0xfa9e recupera el A guardado: mide un pulso entero
+C 0xfaa3 mide un pulso entero
+C 0xfaa6 sale de busca_el_sincronismo si dos_flancos vuelve con NC
+C 0xfaae no: atras, a 0xFAA3: mide un pulso entero
+C 0xfab4 DE es cero?
+C 0xfab5 cero si los dos bytes de DE lo son
+C 0xfab6 no: atras, a 0xFA89
+C 0xfab9 con acarreo, la suma cuadra; quien llama no lo mira, y el juego arranca igual
+C 0xfabb sale con las banderas de esa comparacion de busca_el_sincronismo
+C 0xfabc mide medio pulso y cambia el borde
+C 0xfabf sale de dos_flancos si un_flanco vuelve con NC
+C 0xfac3 no: atras, a 0xFAC2
+C 0xfac5 mira si A es cero
+C 0xfac8 sale de un_flanco si es cero
+C 0xfad1 si: atras, a 0xFAC6
+C 0xfad7 un numero cualquiera
+C 0xfadb al color del borde: las rayas de la carga
+C 0xfadf al VDP
+C 0xfae1 acarreo: un_flanco dice que no
+C 0xfae2 sale con acarreo de un_flanco
+C 0xfaeb al VDP
+C 0xfaef al VDP
+C 0xfaf1 fin de fin_de_lectura
+L 0xfa58 espera_el_tono_1
+L 0xfa64 espera_el_tono_2
+L 0xfa89 busca_el_sincronismo_1
+L 0xfa91 busca_el_sincronismo_2
+L 0xfa9b busca_el_sincronismo_3
+L 0xfa9d busca_el_sincronismo_4
+L 0xfaa1 busca_el_sincronismo_5
+L 0xfaa3 busca_el_sincronismo_6
+L 0xfac2 un_flanco_1
+L 0xfac6 un_flanco_2

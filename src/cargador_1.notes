@@ -1,0 +1,11 @@
+# Generado por tools/anota.py a partir de src/cargador_1.mano. No se edita.
+L 0xDDA0 arranque Busca la RAM, la pone en las cuatro paginas, copia el lector a su sitio y salta a el
+C 0xdda0 la RAM de cada pagina, a 0xE291
+C 0xdda3 la pone en la pagina 0
+C 0xdda6 en la 1
+C 0xdda9 y en la 2
+C 0xddac el lector, tal como viene en la cinta
+C 0xddaf adonde se ejecuta, por encima de todo lo que va a cargar
+C 0xddb2 242 bytes
+C 0xddb5 el lector, a su sitio
+C 0xddb7 y a leer el juego

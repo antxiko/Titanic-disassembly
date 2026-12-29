@@ -1,0 +1,53 @@
+# Generado por tools/anota.py a partir de src/datos_1.mano. No se edita.
+L 0x8F80 pinta_el_marco La escafandra y los mandos, desde los datos que lleva detras; se ejecuta una vez y luego se pisa
+L 0x8F95 un_puniado_de_iguales Un valor y cuantas veces se repite
+L 0x8FB3 un_color_del_marco Uno por casilla de ocho por ocho, repetido en sus ocho lineas
+D 0x61A8 0x639C letras_repetidas Las primeras letras otra vez, sin las que faltan al final; nadie las lee
+D 0x639C 0x6590 letras De ocho por ocho, desde el espacio
+D 0x6590 0x8990 piezas_del_mapa 64 de 32 por 32 puntos: 128 bytes de puntos y 16 colores del Spectrum
+D 0x8990 0x8F78 mapa 24 filas de 63 piezas; con el bit 7, del reves
+D 0x8F78 0x8F80 relleno_8F78 Entre el mapa y el programa
+D 0x8FCB 0xA0E5 puntos_del_marco Parejas: valor y cuantas veces
+D 0xA0E5 0xA3E5 colores_del_marco 768, del Spectrum
+D 0xA3E5 0xA600 resto_del_ensamblador Restos de la herramienta con la que se hizo: una lista de direcciones y su menu, Assemble, Bye, Current State...
+D 0xA600 0xC562 puntos_de_las_figuras En cada linea, las mascaras y luego los puntos
+D 0xC562 0xC6A2 agujas_del_reloj Diez, de 16 por 16 puntos
+D 0xC6A2 0xC722 esfera_del_reloj 32 por 32 puntos
+D 0xC722 0xC723 suelto_C722 Un byte que nadie usa
+C 0x8f80 con la pantalla a medias no puede saltar nada
+C 0x8f81 los colores, en la VRAM
+C 0x8f84 las 768 casillas
+C 0x8f87 negro sobre negro: que no se vea como se pinta
+C 0x8f8c los puntos, desde el principio de la VRAM
+C 0x8f8f las parejas van detras de esta rutina
+C 0x8f92 cuantas parejas hay
+C 0x8f95 guarda BC: hace falta para otra cosa
+C 0x8f96 lee parejas
+C 0x8f97 HL al byte siguiente de parejas
+C 0x8f9b HL al byte siguiente de parejas
+C 0x8f9c HL pasa a DE: parejas
+C 0x8f9d guarda BC: hace falta para otra cosa
+C 0x8fa1 BC otra vez, como en 0x8F9D
+C 0x8fa3 HL pasa a DE, y al reves
+C 0x8fa4 BC otra vez, como en 0x8F95
+C 0x8fa5 BC, una vuelta menos
+C 0x8fa6 queda algo en BC?
+C 0x8fa7 cero si los dos bytes de BC lo son
+C 0x8fa8 no: un valor y cuantas veces se repite
+C 0x8faa las 768 casillas
+C 0x8fad los colores, en la VRAM
+C 0x8fb0 detras de las parejas
+C 0x8fb3 guarda BC: hace falta para otra cosa (las ocho lineas de la casilla llevan)
+C 0x8fb4 lee 768, del Spectrum
+C 0x8fb8 HL al byte siguiente, para la proxima
+C 0x8fb9 las ocho lineas de la casilla llevan el mismo color
+C 0x8fbc HL pasa a DE: las ocho lineas de la casilla llevan el mismo
+C 0x8fbd guarda BC: hace falta para otra cosa
+C 0x8fc1 BC otra vez, como en 0x8FBD
+C 0x8fc3 HL pasa a DE, y al reves
+C 0x8fc4 BC otra vez, como en 0x8FB3
+C 0x8fc5 BC, una vuelta menos
+C 0x8fc6 queda algo en BC?
+C 0x8fc7 cero si los dos bytes de BC lo son
+C 0x8fc8 no: uno por casilla de ocho por ocho, repetido en sus ocho lineas
+C 0x8fca fin de un_color_del_marco

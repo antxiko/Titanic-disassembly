@@ -1,0 +1,53 @@
+8d16 la puerta de la cubierta cuarta, columna 20 del mapa
+8d2b la puerta de la cubierta cuarta, columna 41 del mapa
+8d55 la misma puerta, la pieza de debajo
+8d6a la misma puerta, la pieza de debajo
+8e0b la puerta del cuarto de la caja fuerte
+8e4a la misma puerta, la pieza de debajo
+ce78 lo que se suma a cada linea de puntos
+ce79 lo que se suma, byte alto
+ceaa lo que se suma a cada fila de colores
+ceab lo que se suma, byte alto
+cf83 lo que falta por mover la vista a lo ancho
+cf84 lo que falta por mover la vista a lo alto
+cf85 la columna del mapa que se ve a la izquierda
+cf86 la fila del mapa que se ve arriba
+cf87 la pieza del mapa que toca
+cf8b donde estan los puntos de la figura
+cf8d lo que se ha pulsado
+cf8e el alto de la figura
+cf8f el ancho de la figura
+cf90 los arpones que quedan, mas dos
+cf91 los arpones que hay pintados
+cf92 las vidas que quedan, mas dos
+cf93 las vidas que hay pintadas
+cf94 lo que falta para la raya siguiente del reloj
+cf95 las rayas del reloj de oxigeno, de 0 a 10
+cf96 la linea de la ventana en la que se pinta
+cf97 las columnas que la figura se sale por la izquierda
+cf98 si lleva el explosivo
+cf99 una vuelta si y otra no, para los parpadeos
+cf9a los pasos de ese bicho
+d0c0 la rutina que lee los mandos
+d6a4 el color del MSX para el negro con brillo
+e7a2 el truco: deja en nada una de las dos restas de las vidas
+eaeb el color de la linea del teclado
+eaf8 el color de la linea de la palanca
+f02b donde se apunta la tecla siguiente
+f02d el codigo de la tecla
+f114 lo que falta para los creditos
+f23b la clave que se escribe
+f2c6 el sonido que se pide
+f2c7 la ventana esta lista para la pantalla
+f861 que voz es
+f862 el tempo
+f863 la copia de los registros del PSG
+f869 el periodo del ruido
+f86a la mezcla de los canales
+f86b la copia de los volumenes
+f86e las fichas de las voces
+f8f8 las cuentas del ruido
+f902 que envolventes se repiten
+f903 el ruido de base
+f904 lo que suma su envolvente
+f905 que voz lleva el ruido

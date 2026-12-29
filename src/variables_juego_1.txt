@@ -1,0 +1,44 @@
+cf6d lo que falta por mover la vista a lo ancho
+cf6e lo que falta por mover la vista a lo alto
+cf6f la columna del mapa que se ve a la izquierda
+cf70 la fila del mapa que se ve arriba
+cf71 la pieza del mapa que toca
+cf75 donde estan los puntos de la figura
+cf77 lo que se ha pulsado
+cf78 el alto de la figura
+cf79 el ancho de la figura
+cf7a los arpones que quedan, mas dos
+cf7b los arpones que hay pintados
+cf7c las vidas que quedan, mas dos
+cf7d las vidas que hay pintadas
+cf7e lo que falta para la raya siguiente del reloj
+cf7f las rayas del reloj de oxigeno, de 0 a 10
+cf81 la linea de la ventana en la que se pinta
+cf82 las columnas que la figura se sale por la izquierda
+cf83 los pasos de ese bicho
+d1d8 la rutina que lee los mandos
+e771 el truco: deja en nada una de las dos restas de las vidas
+ee76 donde se apunta la tecla siguiente
+ee78 el codigo de la tecla
+ef5f lo que falta para los creditos
+efe2 el sonido que se pide
+efe3 la ventana esta lista para la pantalla
+ce62 lo que se suma a cada linea de puntos
+ce63 lo que se suma, byte alto
+ce94 lo que se suma a cada fila de colores
+ce95 lo que se suma, byte alto
+ea47 el color de la linea del teclado
+ea54 el color de la linea de la palanca
+d79a el color del MSX para el negro con brillo
+f57d que voz es
+f57e el tempo
+f57f la copia de los registros del PSG
+f585 el periodo del ruido
+f586 la mezcla de los canales
+f587 la copia de los volumenes
+f58a las fichas de las voces
+f614 las cuentas del ruido
+f61e que envolventes se repiten
+f61f el ruido de base
+f620 lo que suma su envolvente
+f621 que voz lleva el ruido
